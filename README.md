@@ -87,7 +87,7 @@ This is my independent learning and personal project collection. Topics describe
 
 | Repository name | Focus | Status |
 | --- | --- | --- |
-| [artificial-intelligence](https://github.com/imramakrishnak/artificial-intelligence) | Classical AI, mathematics, machine learning and data science | Getting started |
+| [artificial-intelligence-learning](https://github.com/imramakrishnak/artificial-intelligence-learning) | Classical AI, mathematics, machine learning and data science | Getting started |
 
 ### Web development
 
