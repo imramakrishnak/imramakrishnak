@@ -62,6 +62,7 @@ This is my independent learning and personal project collection. Topics describe
 
 | Repository name | Focus | Status |
 | --- | --- | --- |
+| [telecommunications-learning](https://github.com/imramakrishnak/telecommunications-learning) | 2G–6G, mobile network architecture, 3GPP/ETSI standards, interfaces, protocols and call flows | Getting started |
 | [ttcn-3-learning](https://github.com/imramakrishnak/ttcn-3-learning) | Eclipse TITAN, test cases, protocol testing and reusable suites | Content available |
 
 ### Programming & systems
