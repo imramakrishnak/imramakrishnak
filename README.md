@@ -116,6 +116,14 @@ This is my independent learning and personal project collection. Topics describe
 - Juniper Networks Certified Associate, Junos (JNCIA-Junos)
 - Certified SAFe 4 Practitioner
 
+## Repository & Contribution Policy
+
+My personal repositories are maintained for independent learning, research and technical development.
+
+They are publicly accessible for reference and educational purposes, but external contributions, pull requests and issues are not accepted. Use and redistribution are subject to the applicable repository license.
+
+[View Contribution Policy](https://github.com/imramakrishnak/.github/blob/main/CONTRIBUTING.md)
+
 ## Connect
 
 I welcome discussions about telecom core networks, solution architecture, software quality, test automation, cloud-native engineering and applied research.
