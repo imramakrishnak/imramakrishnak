@@ -93,7 +93,7 @@ This is my independent learning and personal project collection. Topics describe
 
 | Repository name | Focus | Status |
 | --- | --- | --- |
-| [web-development](https://github.com/imramakrishnak/web-development) | HTML, CSS, JavaScript and frontend frameworks | Getting started |
+| [web-development-learning](https://github.com/imramakrishnak/web-development-learning) | HTML, CSS, JavaScript and frontend frameworks | Getting started |
 
 <!-- PORTFOLIO:END -->
 
