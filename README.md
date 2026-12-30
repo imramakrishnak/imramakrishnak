@@ -60,42 +60,40 @@ This is my independent learning and personal project collection. Topics describe
 
 ### Telecom & test automation
 
-| Repository | Focus | Status |
+| Repository name | Focus | Status |
 | --- | --- | --- |
-| [TTCN-3 learning](https://github.com/imramakrishnak/ttcn-3-learning) | Eclipse TITAN, test cases, protocol testing and reusable suites | Content available |
+| [ttcn-3-learning](https://github.com/imramakrishnak/ttcn-3-learning) | Eclipse TITAN, test cases, protocol testing and reusable suites | Content available |
 
 ### Programming & systems
 
-| Repository | Focus | Status |
+| Repository name | Focus | Status |
 | --- | --- | --- |
-| [C programming](https://github.com/imramakrishnak/c-programming) | C, GCC, GDB, Make and ELF | Content available |
-| [C++ programming](https://github.com/imramakrishnak/cpp-programming) | Modern C++, object-oriented design and STL | Getting started |
-| [Python programming](https://github.com/imramakrishnak/python-programming) | Python, object-oriented programming and data analysis | Getting started |
-| [Java programming](https://github.com/imramakrishnak/java-programming) | Java SE, enterprise Java, Ant and Maven | Getting started |
-| [Go programming](https://github.com/imramakrishnak/go-programming) | Go, concurrency and systems tools | Getting started |
-| [Rust programming](https://github.com/imramakrishnak/rust-programming) | Rust, ownership and memory-safe systems programming | Getting started |
-| [Programming labs](https://github.com/imramakrishnak/programming) | General programming practice | Content available |
+| [c-programming](https://github.com/imramakrishnak/c-programming) | C, GCC, GDB, Make and ELF | Content available |
+| [cpp-programming](https://github.com/imramakrishnak/cpp-programming) | Modern C++, object-oriented design and STL | Getting started |
+| [python-programming](https://github.com/imramakrishnak/python-programming) | Python, object-oriented programming and data analysis | Getting started |
+| [java-programming](https://github.com/imramakrishnak/java-programming) | Java SE, enterprise Java, Ant and Maven | Getting started |
+| [go-programming](https://github.com/imramakrishnak/go-programming) | Go, concurrency and systems tools | Getting started |
+| [rust-programming](https://github.com/imramakrishnak/rust-programming) | Rust, ownership and memory-safe systems programming | Getting started |
 
 ### Cloud-native & architecture
 
-| Repository | Focus | Status |
+| Repository name | Focus | Status |
 | --- | --- | --- |
-| [Containers](https://github.com/imramakrishnak/containers-learning) | Docker, Podman, container runtimes and networking | Getting started |
-| [Kubernetes](https://github.com/imramakrishnak/kubernetes-learning) | Kubernetes, networking, Istio and MetalLB | Getting started |
-| [System design](https://github.com/imramakrishnak/system-design-learning) | Distributed systems, scalability and architecture patterns | Getting started |
+| [containers-learning](https://github.com/imramakrishnak/containers-learning) | Docker, Podman, container runtimes and networking | Getting started |
+| [kubernetes-learning](https://github.com/imramakrishnak/kubernetes-learning) | Kubernetes, networking, Istio and MetalLB | Getting started |
+| [system-design-learning](https://github.com/imramakrishnak/system-design-learning) | Distributed systems, scalability and architecture patterns | Getting started |
 
 ### AI & data science
 
-| Repository | Focus | Status |
+| Repository name | Focus | Status |
 | --- | --- | --- |
-| [Artificial intelligence](https://github.com/imramakrishnak/artificial-intelligence) | Classical AI, mathematics, machine learning and data science | Getting started |
+| [artificial-intelligence](https://github.com/imramakrishnak/artificial-intelligence) | Classical AI, mathematics, machine learning and data science | Getting started |
 
-### Web & technical documentation
+### Web development
 
-| Repository | Focus | Status |
+| Repository name | Focus | Status |
 | --- | --- | --- |
-| [Web development](https://github.com/imramakrishnak/web-development) | HTML, CSS, JavaScript and frontend frameworks | Getting started |
-| [Technical knowledge base](https://github.com/imramakrishnak/imramakrishnak.github.io) | Technical notes and documentation with MkDocs and GitHub Pages | Content available |
+| [web-development](https://github.com/imramakrishnak/web-development) | HTML, CSS, JavaScript and frontend frameworks | Getting started |
 
 <!-- PORTFOLIO:END -->
 
