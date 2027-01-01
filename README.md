@@ -130,3 +130,9 @@ They are publicly accessible for reference and educational purposes, but externa
 I welcome discussions about telecom core networks, solution architecture, software quality, test automation, cloud-native engineering and applied research.
 
 [ramakrishnak.com](https://ramakrishnak.com) · [LinkedIn](https://www.linkedin.com/in/im-ramakrishnak/) · [ORCID: 0009-0007-5655-3025](https://orcid.org/0009-0007-5655-3025)
+
+## License and disclaimer
+
+- [CC BY 4.0](LICENSE) — original documentation, explanatory notes and diagrams.
+- [MIT License](LICENSE-CODE) — independently developed source code, scripts and examples.
+- [Disclaimer and licensing scope](DISCLAIMER.md) — independent personal work; provided as-is; verify before use; third-party rights and existing licenses remain intact.
